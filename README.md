@@ -30,6 +30,10 @@ Every element in the scene—the 3D botanical plant, hero leaf, eggs, hatching l
 
 ## Features
 
+## Demo Preview
+
+https://github.com/user-attachments/assets/94689a11-ea14-4593-bf29-7e26a2c6275f
+
 ### Life Cycle & Metamorphosis Timeline
 
 The simulation runs across a full `56.0`-second cycle (`LIFE_SECONDS = 56.0`) with live HUD captions, step markers, and day progression (`DAY 01` to `DAY 31`):
